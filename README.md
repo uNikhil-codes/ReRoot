@@ -6,6 +6,7 @@ Many people plant baby trees on Day 1, take one selfie, and forget to water them
 
 > **No care = ₹0. Keep the tree alive = Earn virtual rewards!**
 
+**HERE'S THE WORKING LIVE DEMO  : https://gentle-bonbon-1d36c5.netlify.app/ **
 ---
 
 ## Screenshots
