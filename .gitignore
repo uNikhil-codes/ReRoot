@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+*.tsbuildinfo
+
+# Logs & OS junk
+*.log
+.DS_Store
+Thumbs.db
+
+# Local submission docs (kept offline to protect member photos & emails)
+submissions/
+ReRoot_CSP_Review1.pptx
+
+# Local env files
+.env
+.env.*
